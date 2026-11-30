@@ -1,0 +1,7 @@
+# The API server (src/ensemble_api_server.py) uses only the Python standard
+# library and needs no packages. These are for the example client
+# (src/ensemble_pipeline.py), the tutorial notebook and the test suite.
+matplotlib>=3.7
+pandas>=2.0
+requests>=2.31
+pytest>=7.0
